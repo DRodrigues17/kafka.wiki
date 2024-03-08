@@ -20,7 +20,7 @@ zookeeper:
 ```
 ## Explicando configuração Kafka: 
 
-Aqui na configuração do Kafka, definimos qual a imagem dele que queremos, definimos que vai executar na rede broker-Kafka, definimos que depende do zookeeper e que vai executar na porta 29092 e ali nas variáveis de ambiente definimos algumas coisas do contexto do Kafka.
+Aqui na configuração do Kafka, definimos qual a imagem dele que queremos, definimos que vai executar na rede broker-Kafka, definimos que depende do zookeeper e que vai executar na porta 9092 e ali nas variáveis de ambiente definimos algumas coisas do contexto do Kafka.
 
 
 ```yaml
@@ -31,7 +31,7 @@ kafka:
     depends_on:
       - zookeeper
     ports:
-      - "29092:29092"
+      - "9092:9092"
     environment:
       KAFKA_BROKER_ID: 1
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
