@@ -24,4 +24,12 @@ Esse é responsável por consumir oque estiver no tópico, ele vai ler as mensag
 
 É interessante notar que na imagem temos 2 tipos de consumidores, o consumidor do canto superior direito que está sozinho por assim dizer o do canto inferior direito, que seria um grupo de consumidores
 - consumidor standalone ou sozinho : esse seria por exemplo, uma API que tem um único pod.
-- consumidor em grupo ou consumo distribuido: esse seria por exemplo, uma API que possuí vários pods, onde o consumo está distribuído entre eles e cada um está assinado em uma partição do tópico.
+- consumidor em grupo ou consumo distribuído: esse seria por exemplo, uma API que possuí vários pods, onde o consumo está distribuído entre eles e cada um está assinado em uma partição do tópico.
+
+### Grupos de consumo e balanceamento de carga:
+
+Ainda falando sobre grupo de consumo é interessante dizer o que aconteceria se o grupo representado na imagem tivesse 9 consumidores, todos apontando pro tópico 3. Nesse cenário considerando que o tópico 3 possui 8 partições, cada consumidor seria assinado em uma partição, porém o 9º consumidor não conseguiria ler nenhuma mensagem por falta de uma partição. 
+
+Esse balanceamento entre os consumidores é o Kafka quem faz por baixo dos panos, isso serve para limitar o número de consumidores, uma vez que todos fossem do mesmo grupo e o número de consumidores ficaria limitado ao número de partições.
+
+Note que uma vez não tendo um grupo definido, poderíamos ter vários consumidores independente do número de partições, nesse cenário o Kafka ainda faria um balanceamento para que cada consumidor ficasse em uma partição diferente, porém o número de consumidores não seria limitado pelo número de partições
