@@ -33,3 +33,5 @@ Ainda falando sobre grupo de consumo é interessante dizer o que aconteceria se 
 Esse balanceamento entre os consumidores é o Kafka quem faz por baixo dos panos, isso serve para limitar o número de consumidores, uma vez que todos fossem do mesmo grupo e o número de consumidores ficaria limitado ao número de partições.
 
 Note que uma vez não tendo um grupo definido, poderíamos ter vários consumidores independente do número de partições, nesse cenário o Kafka ainda faria um balanceamento para que cada consumidor ficasse em uma partição diferente, porém o número de consumidores não seria limitado pelo número de partições
+
+A titulo de curiosidade, é interessante citar que no cenário representado pela imagem, em que existem 8 partições e o grupo é composto por 4 consumidores, cada um ficaria assinado em 2 partições.
