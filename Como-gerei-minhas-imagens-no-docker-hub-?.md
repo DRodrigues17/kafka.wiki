@@ -126,3 +126,16 @@ docker-compose up -d
 ```
 
 Com isso, testei as requisições da maneira descrita na página [Coleção de requisições do postman](https://github.com/DRodrigues17/kafka/wiki/Coleção-de-requisições-do-postman)
+
+## Registrando essa imagem no dockerhub
+
+A titulo de curiosidade, para subir minhas imagens no dockerhub. 
+
+executei `docker login` no terminal para logar no docker usando minhas credenciais já registradas no [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+após isso executei o seguinte comando para subir as imagens que queria, no caso executei uma vez para subir o producer e outra para o consumer:
+```console
+docker push drodrigues17/kafka-object-producer:1.0.0
+
+```
+agora elas estão disponíveis na minha [página no dockerhub](https://hub.docker.com/u/drodrigues17)
