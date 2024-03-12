@@ -1,4 +1,4 @@
-
+Utilize essa coleção do [postman](https://www.postman.com/downloads/) para testar as requisições.
 
 [estudos-kafka.postman_collection.json](https://github.com/DRodrigues17/kafka/files/14565597/estudos-kafka.postman_collection.json)
 
