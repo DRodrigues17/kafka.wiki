@@ -43,7 +43,7 @@ docker build -t drodrigues17/kafka-object-producer:1.0.0 .
 - o trecho `docker build` serve para indicar ao docker que quero gerar uma imagem
 - a flag `-t` serve para indicar que é uma imagem de minha propriedade
 - o trecho `drodrigues17` serve para eu nomear o responsável pela imagem. Se você for executar esse comando precisa passar o nome do seu usuário no [dockerhub](https://hub.docker.com/)
-- o recho `/kafka-object-producer` é para indicar o nome da imagem, nesse caso deixei o nome do projeto mesmo
+- o trecho `/kafka-object-producer` é para indicar o nome da imagem, nesse caso deixei o nome do projeto mesmo
 - o trecho `:1.0.0` server para especificar a versão da imagem
 -o . no final do comando é pra indicar que o dockerfile está na mesma pasta em que o terminal está aberto
 
