@@ -95,7 +95,7 @@ services:
       KAFKA_BROKERCONNECT: kafka:29092
 
   producer:
-    image: drodrigues17/kafka-object-producer:1.0.1
+    image: drodrigues17/kafka-object-producer:1.0.0
     networks:
       - broker-kafka
     depends_on:
@@ -105,7 +105,7 @@ services:
     environment:
       KAFKA_HOST: kafka:29092
   consumer:
-    image: drodrigues17/kafka-object-consumer:1.0.1
+    image: drodrigues17/kafka-object-consumer:1.0.0
     networks:
       - broker-kafka
     depends_on:
