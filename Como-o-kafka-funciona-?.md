@@ -1,9 +1,3 @@
-O kafka é um sistema de mensageria
-
-
-
-
-# Como o kafka funciona ? 
 
 ![image](https://github.com/DRodrigues17/kafka/assets/91800053/b1dc8d7c-4680-4985-ad8f-9b52864823db)
 
