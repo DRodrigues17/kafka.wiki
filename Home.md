@@ -1,1 +1,0 @@
-# Oque é o apache kafka ? 
