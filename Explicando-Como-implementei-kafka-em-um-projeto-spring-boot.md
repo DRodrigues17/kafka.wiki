@@ -22,7 +22,12 @@ spring:
 
 ## Producers
 
-producer config
+Aqui configuramos o producer do Kafka, o responsável por fazer o envio das mensagens para o tópico.
+
+Primeiro configuro o producer factory, para criar uma fábrica de producers Kafka, que vai criar os producers para enviar as mensagens. nesse método definimos servidor em que o kafka está sendo executado e suas classes de serialização. Após isso passamos o producerFactory para o kafka template, para que ele tome nossa configuração como base quando o chamarmos para enviar as mensagens.
+
+## producer config
+
 ```java
 @RequiredArgsConstructor
 @Configuration
@@ -46,7 +51,11 @@ public class JsonProducerConfig {
 
 }
 ```
-kafka config
+## kafka config
+
+Aqui definimos as propriedades do Kafka, como os servidores em que ele está conectado.
+
+Também aproveitei pra configurar  projeto para criar um tópico no cluster em que ele se conectar, isso claro, caso o tópico já não existir, defini o nome do tópico, o numero de replicas e de partições.
 
 ```java
 @RequiredArgsConstructor
@@ -73,7 +82,7 @@ public class KafkaAdminConfig {
   }
 }
 ```
-Service 
+## Service 
 
 Aqui é onde enviamos nossas mensagens para o tópico de fato, primeiro instanciamos o kafka template na classe para podermos fazer o envio.
 
