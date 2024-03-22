@@ -1,7 +1,8 @@
 
 ![image](https://github.com/DRodrigues17/kafka/assets/91800053/b1dc8d7c-4680-4985-ad8f-9b52864823db)
 
-na imagem acima vemos 3 entidades principais, o produtor, o tópico e os consumidores, seus respectivos papeis são:
+## Brocker :
+É quem armazena os tópicos e salva todas as mensagens, poderíamos dizer que o broker é o Kafka em si, pois ele faz todo o gerenciamento de tópicos e mensagens.
 
 ## Tópico :
 Esse seria o responsável por receber e prover as mensagens, suas partições permitem que vários consumidores leiam o tópico em paralelo, o Kafka por sua vez faria o rebalanceamento dos consumidores entre as partições, para que todos consigam ler as mensagens sem grandes problemas de processamento ou concorrência. 
