@@ -1,7 +1,7 @@
 **WIKI**
 
-* [Home](https://github.com/DRodrigues17/kafka/wiki)
-* [Como o kafka funciona](https://github.com/DRodrigues17/kafka/wiki/Como-o-kafka-funciona)
+* [Oque é o apache kafka](https://github.com/DRodrigues17/kafka/wiki)
+* [Como o Kafka funciona](https://github.com/DRodrigues17/kafka/wiki/Como-o-kafka-funciona)
 * [explicando o docker-compose](https://github.com/DRodrigues17/kafka/wiki/Excplicando-o-docker‐compose)
 * explicando o código
 * [Como gerei minhas imagens no dockerhub](https://github.com/DRodrigues17/kafka/wiki/Como-gerei-minhas-imagens-no-dockerhub)
