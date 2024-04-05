@@ -13,7 +13,7 @@ Esse fluxo funciona, porem tem o problema de que uma vez a comunicação sendo s
 
 ### Entendendo solução
 
-![image](https://github.com/DRodrigues17/kafka/assets/91800053/9040ec91-0736-494a-8664-d7f3863d7754)
+![image](https://github.com/DRodrigues17/kafka/assets/91800053/de7b2c7c-5738-4081-acf1-a1f7476b5cb5)
 
 
 Com o Kafka na jogada, a comunicação entre os serviços vira assíncrona e uma vez ele estando funcionando, os serviços que recebem informação podem enviar 
